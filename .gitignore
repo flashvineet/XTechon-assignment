@@ -1,0 +1,15 @@
+node_modules/
+node_modules/fronend/
+node_modules/backend/
+dist/
+build/
+.env
+.env.local
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
